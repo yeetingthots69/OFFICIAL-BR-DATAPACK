@@ -1,0 +1,5 @@
+execute as @a[nbt={SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.knockback_resistance base set 0.8
+execute as @a[nbt={SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.movement_speed base set 0.05
+execute as @a[nbt={SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.max_health base set 30
+execute as @a[nbt={SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run effect give @s darkness infinite 1
+execute at @a[nbt={SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run particle dust{scale:2,color:[1,2,0]} ~ ~ ~ 0.5 0.5 0.5 1 5 force

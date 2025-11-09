@@ -1,0 +1,15 @@
+{
+    "values": 
+    [
+        "br:mortar_strike/check",
+        "br:cobweb_bow/exec",
+        "br:combat_bow/exec",
+        "br:dripstone_strike/check",
+        "br:orbital_laser/check",
+        "br:sentry_gun/check",
+        "br:juggernaut/effect_add",
+        "br:juggernaut/effect_remove",
+        "br:particles",
+        "br:exfil_check"
+    ]
+}

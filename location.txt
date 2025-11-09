@@ -1,0 +1,8 @@
+\.minecraft\saves\OFFICIAL BR\datapacks
+paste the whole folder (OFFICIAL BR DATAPACK) in \datapacks
+
+Last updated on Sep 24th 2024, 1:54pm (UTC+7)
+Datapack is playable
+
+Version 1.21 - 1.21.1
+Datapack format 48

@@ -1,0 +1,5 @@
+execute as @a[nbt=!{SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.knockback_resistance base set 0
+execute as @a[nbt=!{SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.movement_speed base set 0.1
+execute as @a[nbt=!{SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.max_health base set 20
+execute as @a[nbt=!{SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run effect clear @s darkness
+execute as @a[nbt=!{SelectedItem:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{minigun:1b}}}}] run attribute @s generic.jump_strength base set 0.41999998688697815

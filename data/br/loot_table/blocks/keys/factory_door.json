@@ -1,0 +1,20 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:lever",
+                    "functions": [
+                        {
+                            "function": "set_nbt",
+                            "tag": "{display: {Name: '{\"text\":\"[KEY] Factory Door\",\"color\":\"#FFA500\",\"bold\":true,\"italic\": false,\"obfuscated\":false}'}, CanPlaceOn:[\"minecraft:orange_wool\"]}"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

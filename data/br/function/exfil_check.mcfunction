@@ -1,0 +1,1 @@
+execute as @a if score @s Kills matches 10 run function br:exfil_exec

@@ -1,0 +1,343 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "weight": 2,
+                    "name": "minecraft:bow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "cobweb_bow": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 377
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "blue",
+                                    "italic": false,
+                                    "text": "Cobweb Bow"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "An upgraded bow that shoots sticky arrows and expands into cobwebs."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 2,
+                    "name": "minecraft:blaze_spawn_egg",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "blue",
+                                    "italic": false,
+                                    "text": "Sentry Gun"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "Summons a automated sentry gun that locks on enemies and deal damage."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:bow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "mortar_bow": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 382
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "light_purple",
+                                    "italic": false,
+                                    "text": "Mortar Strike Bow"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "An upgraded bow that converts a normal arrow into mortar strikes."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:bow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "dripstone_bow": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 382
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "light_purple",
+                                    "italic": false,
+                                    "text": "Dripstone Strike Bow"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "An upgraded bow that converts a normal arrow into dripstone strike."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:bow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "laser_bow": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 380
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "light_purple",
+                                    "italic": false,
+                                    "text": "Orbital Laser Bow"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "Summon a moving laser beam along the arrow's path."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:bow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "combat_bow": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 377
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "#FFA500",
+                                    "italic": false,
+                                    "text": "Combat Bow"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "An upgraded bow that converts normal arrows into single explosive shots."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:crossbow",
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": 1
+                        },
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "minigun": true
+                                },
+                                "minecraft:enchantment_glint_override": true
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "quick_charge": 10,
+                                "multishot": 1,
+                                "punch": 2,
+                                "power": 4,
+                                "flame": 1
+                            }
+                        },
+                        {
+                            "function": "set_damage",
+                            "damage": 375
+                        },
+                        {
+                            "function": "set_name",
+                            "name": [
+                                {
+                                    "bold": true,
+                                    "color": "#FFA500",
+                                    "italic": false,
+                                    "text": "Juggernaut's Minigun"
+                                }
+                            ]
+                        },
+                        {
+                            "function": "set_lore",
+                            "lore": [
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "A minigun ripped from a dead juggernaut."
+                                },
+                                {
+                                    "color": "white",
+                                    "italic": false,
+                                    "text": "Spam Right Click to shoot rapidly."
+                                }
+                            ],
+                            "mode": "append"
+                        }
+                    ]
+                },
+                {
+                    "type": "empty",
+                    "weight": 16
+                }
+            ]
+        }
+    ]
+}
